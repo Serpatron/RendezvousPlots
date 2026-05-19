@@ -65,39 +65,10 @@ trajectory extends.
 - **ClickThroughBlocker** (`000_ClickThroughBlocker` in GameData) — required.
   Available on CKAN and SpaceDock.
 
-## Build
+## Install
 
-You need:
-
-- .NET SDK 6+ (or Visual Studio with the .NET Framework 4.8 targeting pack)
-- A KSP 1.12.5 install with ClickThroughBlocker installed in GameData
-
-Set `<KSPDir>` in `RendezvousPlot.csproj`, or pass on the command line:
-
-```sh
-# Windows
-dotnet build -c Release -p:KSPDir="C:\Program Files (x86)\Steam\steamapps\common\Kerbal Space Program"
-
-# macOS
-dotnet build -c Release -p:KSPDir="$HOME/Library/Application Support/Steam/steamapps/common/Kerbal Space Program"
-
-# Linux
-dotnet build -c Release -p:KSPDir="$HOME/.steam/steam/steamapps/common/Kerbal Space Program"
+Drop the RendezvousPlots folder into GameData.
 ```
-
-`RendezvousPlot.dll` is copied automatically into
-`<KSPDir>/GameData/RendezvousPlot/Plugins/`.
-
-## Install (without building)
-
-Drop the DLL at:
-
-```
-<KSPDir>/GameData/RendezvousPlot/Plugins/RendezvousPlot.dll
-```
-
-ClickThroughBlocker must also be installed (it provides
-`000_ClickThroughBlocker/Plugins/ClickThroughBlocker.dll`).
 
 ## Usage
 
