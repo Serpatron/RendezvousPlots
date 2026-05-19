@@ -1,0 +1,6 @@
+# Ignore Build Folders
+bin/
+obj/
+
+# Ignore user-specific project files
+*.user
