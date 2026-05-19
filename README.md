@@ -62,7 +62,7 @@ trajectory extends.
 
 ## Dependencies
 
-- **ClickThroughBlocker** (`000_ClickThroughBlocker` in GameData) — required.
+- **ClickThroughBlocker** 
   Available on CKAN and SpaceDock.
 
 ## Install
