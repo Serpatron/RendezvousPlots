@@ -45,18 +45,18 @@ the chaser into a different SOI from the target, the trail stops there.
 
 Segments of the trajectory where the chaser is in the parent body's shadow
 (cylindrical umbra approximation) are drawn in a darker, cooler-toned version
-of the trail color — so current-orbit shadowed segments are dim blue, and
+of the trail color so current-orbit shadowed segments are dim blue, and
 post-maneuver shadowed segments are dim green dashed. The readout shows
 `[in shadow]` when the chaser is currently eclipsed.
 
 Caveats: the shadow check is a sharp cylinder (no penumbra, no atmospheric
-extinction), and only the immediate parent body casts a shadow — a vessel
+extinction), and only the immediate parent body casts a shadow. A vessel
 orbiting the Mun won't be detected as eclipsed by Kerbin.
 
 ## Manual vs. auto scaling
 
 By default the plot auto-scales to fit the propagated trajectory. Toggle
-**Manual scale** to enter `±range` values in km for each axis — useful for
+**Manual scale** to enter `±range` values in km for each axis. This is useful for
 close-in work where you want a fixed zoom level regardless of how far the
 trajectory extends.
 
@@ -100,21 +100,14 @@ Create maneuver nodes as normal; the post-burn path appears dashed.
 
 - Below the altitude plot: current along & altitude (km)
 - Below the cross plot: current along & cross (km)
-- Rate line: along/alt/cross rate in m/s — what an operator wants for
+- Rate line: along/alt/cross rate in m/s
   proximity ops. Negative *along rate* = closing on V-bar.
 
 ## Limitations
 
 - SOI transitions of the chaser's *current* orbit (i.e., without a maneuver
   node) aren't followed. Only maneuver-node patches are walked.
-- No persistence — window position and slider values reset between scenes.
+- No persistence: window position and slider values reset between scenes.
 - No closest-approach marker (yet).
 
-## License
 
-MIT.
-
-## Files
-
-- `src/RendezvousPlot.cs` — addon, LVLH math, texture renderer
-- `RendezvousPlot.csproj` — MSBuild project
