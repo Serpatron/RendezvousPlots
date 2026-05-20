@@ -3,6 +3,9 @@
 A KSP 1.12.5 mod that visualizes orbital rendezvous in the target vessel's
 LVLH (Local Vertical, Local Horizontal) frame.
 
+![Automatic Scaled Chart](images/ex1.png)
+![Manually Scaled Chart](images/ex2.png)
+
 - **Altitude vs Along-track** — radial separation vs in-track arc length
 - **Top-Down (Cross-track vs Along-track)** — out-of-plane separation
 
@@ -68,7 +71,7 @@ trajectory extends.
 ## Install
 
 Drop the RendezvousPlots folder into GameData.
-```
+
 
 ## Usage
 
